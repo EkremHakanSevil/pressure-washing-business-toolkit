@@ -4,11 +4,11 @@
 
 An 8-tab Excel / Google Sheets workbook for pressure washing and soft washing businesses: quote faster, price every job for real profit, and never forget a re-wash.
 
-**[View on Etsy](https://www.etsy.com/listing/4602384022/pressure-washing-business-spreadsheet)** · **[Download the free demo](demo/Pressure_Washing_Quote_Calculator_FREE_DEMO.xlsx?raw=1)** · Part of [LaneLedger Co.](https://github.com/EkremHakanSevil/laneledger-spreadsheet-tools)
+**[Download the free demo](demo/Pressure_Washing_Quote_Calculator_FREE_DEMO.xlsx?raw=1)** · Part of [LaneLedger Co.](https://github.com/EkremHakanSevil/laneledger-spreadsheet-tools)
 
 ![Pressure Washing Business Toolkit](screenshots/01_hero.jpg)
 
-🎬 **[Watch the 13-second product video](video/product_video.mp4)**
+🎬 **[Watch the 13-second video](video/product_video.mp4)**
 
 ## Features
 
@@ -32,19 +32,18 @@ An 8-tab Excel / Google Sheets workbook for pressure washing and soft washing bu
 
 [`Pressure_Washing_Quote_Calculator_FREE_DEMO.xlsx`](demo/Pressure_Washing_Quote_Calculator_FREE_DEMO.xlsx?raw=1) includes the full Quote Calculator with cost & profit analysis for up to 5 services. Open it in Excel or import it into Google Sheets (File → Import → Upload).
 
-The [full version](https://www.etsy.com/listing/4602384022/pressure-washing-business-spreadsheet) adds 30 services, the Jobs Log, Clients CRM with re-wash reminders, Expenses and the Dashboard.
+The full workbook adds 30 services, the Jobs Log, Clients CRM with re-wash reminders, Expenses and the Dashboard.
 
 ## How it was built
 
 | Area | Details |
 |---|---|
-| Niche research | Keyword demand vs. competition analysis: high search interest for pressure washing, very few competing spreadsheet tools on Etsy |
 | Generation | Python + `openpyxl`: the workbook is generated from code, with styling, dropdown validation, conditional formatting, a chart and ~3,700 formulas |
 | Formulas | Excel-2007-compatible functions (`SUMIFS`, `COUNTIFS`, `INDEX/MATCH`, `MAXIFS`, `EDATE`) so it works in both Excel and Google Sheets |
 | Testing | Headless LibreOffice recalculation (zero formula errors) plus hand-checked cases for quote totals, travel fees, work time, job cost and margin |
-| Images | HTML/CSS templates rendered to 2000×1500 listing images with Playwright |
+| Images | HTML/CSS templates rendered to 2000×1500 images with Playwright |
 
-**AI-assisted:** Built in collaboration with Anthropic's Claude. I chose the niche, pricing and branding, reviewed and tested the product and ran the Etsy listing; Claude helped with research, code generation, design and copywriting. The Etsy listing discloses AI use as required by Etsy's Creativity Standards.
+**AI-assisted:** Built in collaboration with Anthropic's Claude. I chose the niche and branding, and reviewed and tested the workbook; Claude helped with research, code generation, design and copywriting.
 
 ---
-*Screenshots, documentation and a free demo only. The full workbook is sold on Etsy.*
+*This repository contains documentation, screenshots and a working demo. The full workbook is not included.*
